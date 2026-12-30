@@ -1,0 +1,26 @@
+.navBar{
+    background-color: var(--surface-color);
+    display: flex;
+    justify-content: space-between;
+    &>div{
+        display: flex;
+        gap: 10px;
+        align-items: center;
+        &>div{
+            display: flex;
+            gap: 5px;
+        }
+    }
+    padding: 10px;
+}
+
+.navBar a{
+    color: inherit;
+    text-decoration: none;
+}
+
+.divider {
+  width: 1px;
+  background-color: #000000;
+  height: 100%;
+}

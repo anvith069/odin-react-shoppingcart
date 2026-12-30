@@ -1,0 +1,57 @@
+.cartCard {
+  display: grid;
+  grid-template-columns: 80px 1fr auto auto;
+  align-items: center;
+  gap: 16px;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+
+.cartCard img {
+  width: 80px;
+  height: 80px;
+  object-fit: contain;
+}
+
+.cartCard > div:nth-child(2) {
+  font-weight: bold;
+}
+
+.actions {
+  display: grid;
+  grid-template-rows: auto 1fr;
+  gap: 8px;
+  text-align: center;
+}
+
+.qty {
+  display: grid;
+  grid-template-columns: 28px 36px 28px;
+  align-items: center;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.qty button {
+  border: none;
+  background: #f3f3f3;
+  cursor: pointer;
+  padding: 4px 0;
+}
+
+.qty div {
+  width: 100%;
+  text-align: center;
+}
+
+.rmvBtn {
+  border: none;
+  border-radius: 6px;
+  background: #b64747;
+  color: #fff;
+  font-weight: bold;
+  padding: 6px;
+  cursor: pointer;
+}

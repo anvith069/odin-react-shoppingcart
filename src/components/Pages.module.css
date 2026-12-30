@@ -1,0 +1,44 @@
+.pageSection{
+    padding: 10px;
+    overflow-y: auto;
+}
+
+.shopSection{
+    padding: 10px;
+    overflow-y: auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 20px;
+}
+
+.cartSection{
+    padding: 10px;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    justify-content: flex-start;
+}
+
+.cartSectionNoItems{
+    padding: 10px;
+    overflow-y: auto;
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+    & a{
+        text-decoration: none;
+        color: var(--surface-color);
+    }
+    &>div{
+        padding: 10px;
+        border: 1px solid var(--border-color);
+        border-radius: var(--radius-md);
+        &:hover{
+            background-color: var(--primary-hover);
+            transition: background-color 0.3s ease-out 0.1s;
+        }
+        background-color: var(--primary-color);
+    }
+}

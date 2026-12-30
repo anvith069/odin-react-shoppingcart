@@ -1,0 +1,63 @@
+.productCard {
+  display: grid;
+  gap: 8px; /* Replaces all top/bottom margins */
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 12px;
+  font-family: sans-serif;
+}
+
+.productCard img {
+  width: 100%;
+  height: 160px;
+  object-fit: contain;
+  border-radius: 6px;
+}
+
+.productCard h3, .productCard p {
+  margin: 0; /* Resets default browser spacing */
+}
+
+/* Row holding the quantity box and Buy button */
+.actions {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 8px;
+}
+
+/* Box wrapping -, input, and + */
+.qty {
+  display: grid;
+  grid-template-columns: 28px 36px 28px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.qty button {
+  border: none;
+  background: #f3f3f3;
+  cursor: pointer;
+}
+
+.qty input {
+  width: 100%;
+  border: none;
+  text-align: center;
+  appearance: textfield;
+}
+
+.qty input::-webkit-inner-spin-button,
+.qty input::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.buyBtn {
+  border: none;
+  border-radius: 6px;
+  background: #111;
+  color: #fff !important;
+  font-weight: bold;
+  cursor: pointer;
+}
